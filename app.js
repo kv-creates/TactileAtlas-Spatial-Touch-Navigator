@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-zone]').forEach(b=>b.onclick=()=>{navigator.vibrate?.(60);document.querySelector('#status').textContent='Selected zone: '+b.dataset.zone});
